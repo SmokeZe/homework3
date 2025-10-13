@@ -2,14 +2,145 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.println("Hello and welcome!");
+        int aInt = 123;
+        System.out.println("Значение переменной aInt с типом int равно " + aInt);
+        byte aByte = 12;
+        System.out.println("Значение переменной aByte с типом переменной byte равно " + aByte);
+        short aShort = 32000;
+        System.out.println("Значение переменной aShort с типом short равно " + aShort);
+        long aLong = 123456789L;
+        System.out.println("Значение с переменной aLong с типом long равно " + aLong);
+        float aFloat = 12.34f;
+        System.out.println("Значение с переменной aFloat с типом float равно " + aFloat);
+        double aDouble = 56.789;
+        System.out.println("Значение с переменной aDouble с типом double равно " + aDouble);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        double firstValue = 27.12;
+        System.out.println("Значение переменной firstValue с типом double равно " + firstValue);
+        long secondValue = 987678965549L;
+        System.out.println("Значение переменной secondValue с типом long равно " + secondValue);
+        float thirdValue = 2.786f;
+        System.out.println("Значение переменной thirdValue с типом float равно " + thirdValue);
+        int fifthValue = -159;
+        System.out.println("Значение переменной fifthValue с типом int равно " + fifthValue);
+        int sixthValue = 27897;
+        System.out.println("Значение переменной sixthValue с типом int равно " + sixthValue);
+        byte seventhValue = 67;
+        System.out.println("Значение переменной seventhValue с типом byte равно " + seventhValue);
+
+        int pupilsLudmilaPavlovna = 23;
+        System.out.println("Учеников у Людмилы Павловной " + pupilsLudmilaPavlovna);
+        int pupilsAnnaSergeevna = 27;
+        System.out.println("Учеников у Анны Сергеевной " + pupilsAnnaSergeevna);
+        int pupilsEkaterinaAndreevna = 30;
+        System.out.println("Учеников у Екатерины Андреевной " + pupilsEkaterinaAndreevna);
+        int totalSheets = 480;
+        System.out.println("Общее количество листов бумаги " + totalSheets);
+        int totalPupils = pupilsLudmilaPavlovna + pupilsAnnaSergeevna + pupilsEkaterinaAndreevna;
+        System.out.println("Общее количество учеников " + totalPupils);
+        float sheetsPerPupil = (float) totalSheets / totalPupils;
+        System.out.println("На каждого ученика рассчитано " + sheetsPerPupil + " листов бумаги");
+
+        int bottlesPer2Min = 16;
+        System.out.println("Производительность за 2 минуты " + bottlesPer2Min);
+        int minutesPer2 = 2;
+        System.out.println("минуты " + minutesPer2);
+        float bottlesPerMinute = (float) bottlesPer2Min / minutesPer2;
+        System.out.println("Производительность мыши за 1 минуту " + bottlesPerMinute);
+        int minutes20 = 20;
+        System.out.println(minutes20 + " минут");
+        int minutesPerDay = 24 * 60;
+        System.out.println(minutesPerDay + " день");
+        int minutes3Days = 3 * minutesPerDay;
+        System.out.println(minutes3Days + " 3 дня");
+        int minutesPerMonth = 30 * minutesPerDay;
+        System.out.println(minutesPerMonth + " 1 месяц");
+        float bottlesIn20Min = bottlesPerMinute * minutes20;
+        System.out.println("За 20 минут машина произвела " + (int) bottlesIn20Min + " штук бутылок");
+        float bottlesInDay = bottlesPerMinute * minutesPerDay;
+        System.out.println("За сутки машина произвела " + (int) bottlesInDay + " штук бутылок");
+        float bottlesIn3Days = bottlesPerMinute * minutes3Days;
+        System.out.println("За 3 дня машина произвела " + (int) bottlesIn3Days + " штук бутылок");
+        float bottlesInMonth = bottlesPerMinute * minutesPerMonth;
+        System.out.println("За 1 месяц машина произвела " + (int) bottlesInMonth + " штук бутылок");
+
+        int totalPaintCans = 120;
+        System.out.println("Общее кол-во банок с краской " + totalPaintCans);
+        int whiteCansPerClass = 2;
+        System.out.println("Белых банок на класс " + whiteCansPerClass);
+        int brownCansPerClass = 4;
+        System.out.println("Коричневых банок на класс " + brownCansPerClass);
+        int cansPerClass = whiteCansPerClass + brownCansPerClass;
+        System.out.println("Общее кол-во банок на класс " + cansPerClass);
+        int classesCount = totalPaintCans / cansPerClass;
+        System.out.println("Кол-во классов " + classesCount);
+        int whiteCansTotal = whiteCansPerClass * classesCount;
+        System.out.println("Количество белых банок с красской " + whiteCansTotal);
+        int brownCansTotal = brownCansPerClass * classesCount;
+        System.out.println("Количество коричневых банок с красской " + brownCansTotal);
+        System.out.println("В школе, где " + classesCount + " классов, нужно " + whiteCansTotal +
+                " банок белой краски и " + brownCansTotal + " банок коричневой краски");
+
+        int bananasCount = 5;
+        System.out.println("Бананы " + bananasCount + " штук");
+        int bananaWeightGrams = 80;
+        System.out.println("1 банан " + bananaWeightGrams + " грамм");
+        int milkVolumeMl = 200;
+        System.out.println("Молоко " + milkVolumeMl + " мл");
+        float milkGramPerMl = 105f / 100f;
+        System.out.println("100 мл = 105гр,значит 1мл молока " + milkGramPerMl + " грамм");
+        int iceCreamBrickCount = 2;
+        System.out.println("Мороженное-пломбир " + iceCreamBrickCount + " брикета");
+        int iceCreamBrickWeightGrams = 100;
+        System.out.println("Два брикета " + iceCreamBrickWeightGrams + " грамм");
+        int eggsCount = 4;
+        System.out.println("Яиц" + eggsCount);
+        int eggWeightGrams = 70;
+        System.out.println("Одно яйцо " + eggWeightGrams + " грамм");
+        int bananasTotalGrams = bananasCount * bananaWeightGrams;
+        System.out.println("Общий вес бананов " + bananasTotalGrams + " грамм");
+        float milkTotalGrams = milkVolumeMl * milkGramPerMl;
+        System.out.println("Общий вес молока " + milkTotalGrams + " грамм");
+        int iceCreamTotalGrams = iceCreamBrickCount * iceCreamBrickWeightGrams;
+        System.out.println("Общий вес мороженного-пламбир " + iceCreamTotalGrams + " грамм");
+        int eggsTotalGrams = eggsCount * eggWeightGrams;
+        System.out.println("Общий вес яиц " + eggsTotalGrams + " грамм");
+        float totalWeightGrams = bananasTotalGrams + milkTotalGrams + iceCreamTotalGrams + eggsTotalGrams;
+        System.out.println("Вес спортзавтрака в граммах: " + totalWeightGrams + " грамм");
+        float totalWeightKg = totalWeightGrams / 1000f;
+        System.out.println("Вес спортзавтрака в килограммах: " + totalWeightKg + " кг");
+        int targetWeightKg = 7;
+        System.out.println("Вес в кг " + targetWeightKg);
+        int targetWeightGrams = targetWeightKg * 1000;
+        System.out.println("Вес в граммах " + targetWeightGrams);
+        int minDailyLossGrams = 250;
+        System.out.println("Минимально потерянный вес а день " + minDailyLossGrams + " грамм");
+        int maxDailyLossGrams = 500;
+        System.out.println("Максималоьно потерянный вес в день " + maxDailyLossGrams + " грамм");
+        int daysMinLoss = targetWeightGrams / maxDailyLossGrams;
+        System.out.println("Если спортсмен худеет по 250 грамм в день, ему потребуется " + daysMinLoss + " дней");
+        int daysMaxLoss = targetWeightGrams / minDailyLossGrams;
+        System.out.println("Если спортсмен худеет по 500 грамм в день, ему потребуется " + daysMaxLoss + " дней");
+        float daysAverage = (daysMinLoss + daysMinLoss) / 2.0f;
+        System.out.println("В среднем потребуется " + daysAverage + " дней для достижения цели");
+
+        double mashaSalary = 67760;
+        System.out.println("Маша получает зарплату в " + mashaSalary + " тысяч");
+        double denisSalary = 83690;
+        System.out.println("Денис получает зарплату в " + denisSalary + " тысяч");
+        double kristinaSalary = 76230;
+        System.out.println("Денис получает зарплату в " + kristinaSalary + " тысяч");
+        double mashaNewSalary = mashaSalary * 1.1;
+        System.out.println("Новая зарплата Маши увеличенная на 10% составляет " + mashaNewSalary);
+        double denisNewSalary = denisSalary * 1.1;
+        System.out.println("Новая зарплата Дениса увеличенная на 10% составляет " + denisNewSalary);
+        double kristinaNewSalary = kristinaSalary * 1.1;
+        System.out.println("Новая зарплата Кристьины увеличенная на 10% составляет " + kristinaNewSalary);
+        double mashaDiff = mashaNewSalary * 12 - mashaSalary * 12;
+        System.out.printf("Теперь Маша получает %.2f рублей. А её годовой доход вырос на %.2f рублей%n", mashaNewSalary, mashaDiff);
+        double denisDiff = denisNewSalary * 12 - denisSalary * 12;
+        System.out.printf("Теперь Денис получает %.2f рублей. Его годовой доход вырос на %.2f рублей%n", denisNewSalary, denisDiff);
+        double kristinaDiff = kristinaNewSalary * 12 - kristinaSalary * 12;
+        System.out.printf("Теперь Кристина получает %.2f рублей. Её доход вырос на %.2f рублей%n", kristinaNewSalary, kristinaDiff);
     }
 }
