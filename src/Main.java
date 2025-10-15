@@ -41,25 +41,25 @@ public class Main {
         float sheetsPerPupil = (float) totalSheets / totalPupils;
         System.out.println("На каждого ученика рассчитано " + sheetsPerPupil + " листов бумаги");
 
-        int bottlesPer2Min = 16;
-        System.out.println("Производительность за 2 минуты " + bottlesPer2Min);
+        int bottlesPerTwoMin = 16;
+        System.out.println("Производительность за 2 минуты " + bottlesPerTwoMin);
         int minutesPer2 = 2;
         System.out.println("минуты " + minutesPer2);
-        float bottlesPerMinute = (float) bottlesPer2Min / minutesPer2;
+        float bottlesPerMinute = (float) bottlesPerTwoMin / minutesPer2;
         System.out.println("Производительность мыши за 1 минуту " + bottlesPerMinute);
         int minutes20 = 20;
         System.out.println(minutes20 + " минут");
         int minutesPerDay = 24 * 60;
         System.out.println(minutesPerDay + " день");
-        int minutes3Days = 3 * minutesPerDay;
-        System.out.println(minutes3Days + " 3 дня");
+        int minutesThreeDays = 3 * minutesPerDay;
+        System.out.println(minutesThreeDays + " 3 дня");
         int minutesPerMonth = 30 * minutesPerDay;
         System.out.println(minutesPerMonth + " 1 месяц");
         float bottlesIn20Min = bottlesPerMinute * minutes20;
         System.out.println("За 20 минут машина произвела " + (int) bottlesIn20Min + " штук бутылок");
         float bottlesInDay = bottlesPerMinute * minutesPerDay;
         System.out.println("За сутки машина произвела " + (int) bottlesInDay + " штук бутылок");
-        float bottlesIn3Days = bottlesPerMinute * minutes3Days;
+        float bottlesIn3Days = bottlesPerMinute * minutesThreeDays;
         System.out.println("За 3 дня машина произвела " + (int) bottlesIn3Days + " штук бутылок");
         float bottlesInMonth = bottlesPerMinute * minutesPerMonth;
         System.out.println("За 1 месяц машина произвела " + (int) bottlesInMonth + " штук бутылок");
@@ -117,11 +117,11 @@ public class Main {
         System.out.println("Минимально потерянный вес а день " + minDailyLossGrams + " грамм");
         int maxDailyLossGrams = 500;
         System.out.println("Максималоьно потерянный вес в день " + maxDailyLossGrams + " грамм");
-        int daysMinLoss = targetWeightGrams / maxDailyLossGrams;
-        System.out.println("Если спортсмен худеет по 250 грамм в день, ему потребуется " + daysMinLoss + " дней");
-        int daysMaxLoss = targetWeightGrams / minDailyLossGrams;
-        System.out.println("Если спортсмен худеет по 500 грамм в день, ему потребуется " + daysMaxLoss + " дней");
-        float daysAverage = (daysMinLoss + daysMinLoss) / 2.0f;
+        int daysForMinLossPerDay = targetWeightGrams / maxDailyLossGrams;
+        System.out.println("Если спортсмен худеет по 500 грамм в день, ему потребуется " + daysForMinLossPerDay + " дней");
+        int daysForMaxLossPerDay = targetWeightGrams / minDailyLossGrams;
+        System.out.println("Если спортсмен худеет по 250 грамм в день, ему потребуется " + daysForMaxLossPerDay + " дней");
+        float daysAverage = (daysForMinLossPerDay + daysForMaxLossPerDay) / 2.0f;
         System.out.println("В среднем потребуется " + daysAverage + " дней для достижения цели");
 
         double mashaSalary = 67760;
